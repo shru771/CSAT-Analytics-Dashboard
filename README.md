@@ -45,6 +45,9 @@ The dataset contains customer service records with details such as:
 * Complaint Analysis
 * Interactive Filters & Slicers
 
+## Dashboard
+![Dashboard](Dashboard.png)
+
 ## Key Insights
 
 * Phone is the most used communication channel.
